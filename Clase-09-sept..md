@@ -8,3 +8,4 @@ El grupo 3u realiza una rifa de una bici, para pagar su graduación, el boleto c
 
 # Factorial
 Calcule e imprima el factorial para un numero n.
+[Código Factorial](https://github.com/fabian222005/MetodosNumericos-3U/blob/main/src/main/java/com/mycompany/mavenproject1/Factorial_9sept.java)
